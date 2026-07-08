@@ -57,13 +57,22 @@ print(art[user_choice])
 print("Computer choice: ")
 print(art[computer_choice])
 
-if user_choice_int == 1 and computer_choice == 0:
-    print("You win!")
-elif user_choice_int == 2 and computer_choice == 1:
-    print("You win!")
-elif user_choice_int == 0 and computer_choice == 2:
-    print("You win!")
-elif user_choice_int == computer_choice:
+#if user_choice_int == 1 and computer_choice == 0:
+#    print("You win!")
+#elif user_choice_int == 2 and computer_choice == 1:
+#    print("You win!")
+#elif user_choice_int == 0 and computer_choice == 2:
+#    print("You win!")
+#elif user_choice_int == computer_choice:
+#    print("Draw!")
+#else:
+#    print("You lose!")
+
+result = (user_choice_int - computer_choice) % 3
+
+if result == 0:
     print("Draw!")
+elif results == 1:
+    print("You win!")
 else:
     print("You lose!")
