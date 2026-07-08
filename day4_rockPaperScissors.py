@@ -1,16 +1,23 @@
 import random
 
 print("Let's play rock, paper, scissors.")
-user_choice = input("Choose rock, paper, or scissors: \n")
-user_choice_int = 0
-if user_choice == "rock":
-    user_choice_int = 0
-elif user_choice == "paper":
-    user_choice_int = 1
-elif user_choice == "scissors":
-    user_choice_int = 2
-else:
+user_choice = input("Choose rock, paper, or scissors: \n").lower()
+#user_choice_int = 0
+#if user_choice == "rock":
+#    user_choice_int = 0
+#elif user_choice == "paper":
+#    user_choice_int = 1
+#elif user_choice == "scissors":
+#    user_choice_int = 2
+#else:
+#    print("Invalid input")
+
+choices = {"rock": 0, "paper": 1, "scissors": 2}
+
+if user_choice not in choices:
     print("Invalid input")
+
+user_choice_int = choices[user_choice]
 
 computer_choice = random.randint(0,2)
 
