@@ -19,7 +19,7 @@ if user_choice not in choices:
 
 user_choice_int = choices[user_choice]
 
-computer_choice = random.randint(0,2)
+computer_choice = random.choice(list(choices.keys()))
 
 rock = '''
     _______
