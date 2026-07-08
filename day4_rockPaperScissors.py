@@ -47,9 +47,15 @@ scissors = '''
       (____)
 ---.__(___)
 '''
-options = [rock, paper, scissors]
-print(f"Your choice: \n{options[user_choice_int]}")
-print("Computer choice: \n", options[computer_choice])
+
+art = {"rock": rock, "paper": paper, "scissors": scissors}
+
+#options = [rock, paper, scissors]
+print("Your choice: ")
+print(art[user_choice])
+
+print("Computer choice: ")
+print(art[computer_choice])
 
 if user_choice_int == 1 and computer_choice == 0:
     print("You win!")
