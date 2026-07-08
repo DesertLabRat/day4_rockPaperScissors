@@ -36,9 +36,10 @@ art = {"rock": rock, "paper": paper, "scissors": scissors}
 if user_choice not in choices:
     print("Invalid input")
 
-user_choice_int = choices[user_choice]
+user_choice_int = choices.get(user_choice)
 
 computer_choice = random.choice(list(choices.keys()))
+computer_choice_int = choices.get(computer_choice)
 
 print("Your choice: ")
 print(art[user_choice])
@@ -46,11 +47,11 @@ print(art[user_choice])
 print("Computer choice: ")
 print(art[computer_choice])
 
-result = (user_choice_int - computer_choice) % 3
+result = (user_choice_int - computer_choice_int) % 3
 
 if result == 0:
     print("Draw!")
-elif results == 1:
+elif result == 1:
     print("You win!")
 else:
     print("You lose!")
